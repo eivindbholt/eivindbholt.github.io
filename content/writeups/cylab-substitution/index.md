@@ -1,7 +1,7 @@
 ---
 title: "CyLab: Substitution 0-2"
 date: 2026-12-14T15:48:36+01:00
-draft: true
+draft: false
 summary: "Cracking simple substitution ciphers."
 categories: ["CyLab Security Academy"]
 tags: ["Encryption", "Substitution Cipher", "Cryptography", "Medium", "Monoalphabetic"]
